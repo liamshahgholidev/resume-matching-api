@@ -1,0 +1,1 @@
+Synthetic resume example: Python, Django, PostgreSQL, Docker.

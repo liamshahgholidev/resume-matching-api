@@ -1,0 +1,1 @@
+Synthetic role requirements: Python, Django, PostgreSQL, Redis.
